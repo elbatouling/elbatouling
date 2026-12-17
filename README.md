@@ -82,10 +82,7 @@ SIEM/EDR · Event correlation · Threat hunting · Endpoint hardening
 
 Huawei HCIA-Cloud Computing V5.5 · AWS Academy Cloud Foundations · Cisco Networking Academy (Introduction to Cybersecurity, Linux Essentials, IT Essentials, Python Essentials)
 
-## 🎯 Currently
 
-- Looking for a PFE internship in **pentest / offensive security, AppSec or SOC**
-- Building my cybersecurity portfolio
 
 ---
 <p align="center">⭐ Feel free to explore my repositories and get in touch!</p>
