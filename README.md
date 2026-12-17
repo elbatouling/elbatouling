@@ -3,7 +3,7 @@
 
 
 <p align="center">
-  <a href="[https://www.linkedin.com/in/[ton-lien](https://www.linkedin.com/in/elbatoul-hnagnag-82272a342/)]"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/elbatoul-hnagnag-82272a342/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
   <a href="mailto:batoulhngunig@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
 </p>
 
